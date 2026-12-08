@@ -134,6 +134,9 @@ targets:
     sources:
       - path: BighelpWatch
       - path: BighelpWatchShared
+      # zh-Hans fork: ship the string catalog in this bundle too, or every
+      # localized lookup here falls back to English at runtime.
+      - path: Bighelp/Resources/Localizable.xcstrings
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: app.loopdy.mobile.watchkitapp
@@ -158,6 +161,8 @@ targets:
     sources:
       - path: BighelpNotificationService
       - path: Bighelp/NotificationShared
+      # zh-Hans fork: ship the string catalog in this bundle too (see BighelpWatch).
+      - path: Bighelp/Resources/Localizable.xcstrings
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: app.loopdy.mobile.notification-service
@@ -185,6 +190,8 @@ targets:
     sources:
       - path: BighelpShare
       - path: Bighelp/ShareShared
+      # zh-Hans fork: ship the string catalog in this bundle too (see BighelpWatch).
+      - path: Bighelp/Resources/Localizable.xcstrings
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: app.loopdy.mobile.share
@@ -209,6 +216,8 @@ targets:
       - path: BighelpActivityShared
       # The Usage widget draws the same provider logos as the app.
       - path: Bighelp/Resources/ProviderLogos.xcassets
+      # zh-Hans fork: ship the string catalog in this bundle too (see BighelpWatch).
+      - path: Bighelp/Resources/Localizable.xcstrings
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: app.loopdy.mobile.live-activity
@@ -255,6 +264,8 @@ targets:
       - path: Bighelp/SharedFoundation
         excludes:
           - BighelpFoundationSessionRecordProjection.swift
+      # zh-Hans fork: ship the string catalog in this bundle too (see BighelpWatch).
+      - path: Bighelp/Resources/Localizable.xcstrings
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: app.loopdy.desktop
