@@ -8027,6 +8027,12 @@
             "state": "translated",
             "value": "Connection details"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "连接详情"
+          }
         }
       }
     },
