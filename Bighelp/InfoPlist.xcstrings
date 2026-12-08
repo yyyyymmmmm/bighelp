@@ -1,0 +1,262 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSLocalNetworkUsageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bighelp connects directly to the Hermes computer you choose on your home network, VPN or Tailscale."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bighelp 会通过你的家庭网络、VPN 或 Tailscale，直接连接到你选择的 Hermes 电脑。"
+          }
+        }
+      }
+    },
+    "NSHealthShareUsageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When you turn on Apple Health in Device access, Bighelp reads the Health data you allow and shares it with your Hermes computer and the AI provider on it, to answer your health and fitness questions. Bighelp never changes your Health data."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在“设备访问”中打开 Apple 健康后，Bighelp 会读取你允许的健康数据，并分享给你的 Hermes 电脑及其上的 AI 服务商，用于回答你的健康与健身问题。Bighelp 绝不会修改你的健康数据。"
+          }
+        }
+      }
+    },
+    "NSHealthUpdateUsageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bighelp never writes to Apple Health. It only reads the Health data you allow, after you turn on Apple Health in Device access."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bighelp 绝不会写入 Apple 健康。它只会在你于“设备访问”中打开 Apple 健康后，读取你允许的健康数据。"
+          }
+        }
+      }
+    },
+    "NSCalendarsFullAccessUsageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When you enable Calendar tools, your selected agent can read, create, update, and delete calendar events on your request."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "启用日历工具后，你选择的机器人可以按你的要求读取、创建、更新和删除日历日程。"
+          }
+        }
+      }
+    },
+    "NSRemindersFullAccessUsageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When you enable Reminders tools, your selected agent can read, create, update, and delete reminders on your request."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "启用提醒事项工具后，你选择的机器人可以按你的要求读取、创建、更新和删除提醒事项。"
+          }
+        }
+      }
+    },
+    "NSContactsUsageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When you enable Contacts tools, your selected agent can look up, add, change, and delete people in your contacts on your request."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "启用通讯录工具后，你选择的机器人可以按你的要求查找、添加、修改和删除联系人。"
+          }
+        }
+      }
+    },
+    "NSAlarmKitUsageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When you enable Alarms and timers, your selected agent can set, change, and turn off alarms and timers on your request."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "启用闹钟与计时器后，你选择的机器人可以按你的要求设定、修改和关闭闹钟与计时器。"
+          }
+        }
+      }
+    },
+    "NSAppleMusicUsageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When you enable Music, your selected agent can see what's playing, play and pause music, and make playlists on your request."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "启用音乐后，你选择的机器人可以按你的要求查看正在播放的内容、播放和暂停音乐，以及创建播放列表。"
+          }
+        }
+      }
+    },
+    "NSCameraUsageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bighelp uses the camera to scan short-lived pairing codes, power Reflective Vision, and capture photos or scan documents you intentionally attach to chats."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bighelp 使用相机扫描短期有效的配对码、支持 Reflective Vision，以及拍摄照片或扫描你主动附加到聊天中的文档。"
+          }
+        }
+      }
+    },
+    "NSLocationWhenInUseUsageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bighelp shares your location with your agent only when you allow it and the agent asks, for things like finding places near you, and watches places you name while Bighelp is open."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "只有在你允许且机器人询问时，Bighelp 才会把你的位置分享给它，用于查找你附近的地点等事项；Bighelp 打开期间还会关注你命名的地点。"
+          }
+        }
+      }
+    },
+    "NSLocationAlwaysAndWhenInUseUsageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When you enable Arriving and leaving, Bighelp tells your agent when you arrive at or leave the places you name, even when Bighelp is closed. It never tracks where you go."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "启用“到达与离开”后，即使 Bighelp 已关闭，它也会在你到达或离开所命名的地点时通知你的机器人。它绝不会追踪你的行踪。"
+          }
+        }
+      }
+    },
+    "AgentRequest": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your agent asked where you are, for things like finding places near you. Your exact location is shared this one time."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的机器人询问了你所在的位置，用于查找你附近的地点等事项。你的精确位置只会分享这一次。"
+          }
+        }
+      }
+    },
+    "NSMicrophoneUsageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bighelp uses your microphone for live voice conversations with your selected Hermes agent."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bighelp 使用麦克风，让你与所选的 Hermes 机器人进行实时语音对话。"
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryUsageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When you enable Photos tools, your selected agent can find and look at your photos, save pictures, and sort them into albums on your request. You can limit it to the photos you choose."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "启用照片工具后，你选择的机器人可以按你的要求查找和查看你的照片、保存图片，以及将照片整理到相簿中。你可以只允许它访问你选定的照片。"
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryAddUsageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bighelp saves images, GIFs, and videos to Photos only when you choose Save to Photos."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "只有当你选择“保存到照片”时，Bighelp 才会把图片、GIF 和视频保存到照片中。"
+          }
+        }
+      }
+    },
+    "NSSpeechRecognitionUsageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bighelp transcribes your voice on device and sends only your words to your selected Hermes agent."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bighelp 在设备上转写你的语音，只把转写出的文字发送给你选择的 Hermes 机器人。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
