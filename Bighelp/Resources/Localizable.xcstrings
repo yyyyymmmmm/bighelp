@@ -524,8 +524,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "%@ 正在工作"
+            "state": "translated",
+            "value": "%@正在工作"
           }
         }
       }
@@ -1986,8 +1986,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "按聊天"
+            "state": "translated",
+            "value": "跨聊天"
           }
         }
       }
@@ -2515,8 +2515,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "电脑的网址或 IP 地址"
+            "state": "translated",
+            "value": "电脑的地址"
           }
         }
       }
@@ -2699,8 +2699,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "高级 · 消息服务"
+            "state": "translated",
+            "value": "高级 · 消息"
           }
         }
       }
@@ -3458,8 +3458,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "你电脑上的任何机器人都可以在其聊天打开时使用，离开 Bighelp 后的短时间内也可以。"
+            "state": "translated",
+            "value": "你电脑上的任何机器人都能在自己的聊天打开期间使用此功能，你离开 Bighelp 后的一小段时间里也能使用。"
           }
         }
       }
@@ -3481,8 +3481,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "App"
+            "state": "translated",
+            "value": "应用"
           }
         }
       }
@@ -3504,8 +3504,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "App 未安装"
+            "state": "translated",
+            "value": "应用未安装"
           }
         }
       }
@@ -4585,8 +4585,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "纯黑色"
+            "state": "translated",
+            "value": "黑色"
           }
         }
       }
@@ -4930,8 +4930,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "机器人能看到回应"
+            "state": "translated",
+            "value": "机器人能看到表情回应"
           }
         }
       }
@@ -4953,8 +4953,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "使用它的机器人会改用你电脑的声音说话，直到你再次下载。"
+            "state": "translated",
+            "value": "使用它的机器人会用你电脑的声音说话，直到你重新下载它。"
           }
         }
       }
@@ -5252,8 +5252,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "此设备无法拍摄照片。"
+            "state": "translated",
+            "value": "此设备不支持相机拍摄。"
           }
         }
       }
@@ -5413,8 +5413,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "CarPlay 会与这个机器人开始语音聊天。"
+            "state": "translated",
+            "value": "通过 CarPlay 可与这个机器人开始语音聊天。"
           }
         }
       }
@@ -5689,8 +5689,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "角色、动作和智能体"
+            "state": "translated",
+            "value": "形象、动作和智能体"
           }
         }
       }
@@ -5802,8 +5802,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "聊天顶部"
+            "state": "translated",
+            "value": "聊天标题栏"
           }
         }
       }
@@ -6880,8 +6880,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "Codex 与这台 Mac 未能就音频设置达成一致。请重试。"
+            "state": "translated",
+            "value": "Codex 与这台 Mac 的音频设置不兼容。请重试。"
           }
         }
       }
@@ -6903,8 +6903,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "Codex 与这部手机未能就音频设置达成一致。请重试。"
+            "state": "translated",
+            "value": "Codex 与这部手机的音频设置不兼容。请重试。"
           }
         }
       }
@@ -7202,8 +7202,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "宽松"
+            "state": "translated",
+            "value": "宽敞"
           }
         }
       }
@@ -7271,8 +7271,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "伙伴宠物"
+            "state": "translated",
+            "value": "陪伴宠物"
           }
         }
       }
@@ -8835,8 +8835,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "控制面板会话令牌"
+            "state": "translated",
+            "value": "仪表盘会话令牌"
           }
         }
       }
@@ -9226,8 +9226,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "在所有地方删除此设备的通知数据。"
+            "state": "translated",
+            "value": "将删除此设备在各处的通知数据。"
           }
         }
       }
@@ -9387,8 +9387,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "Dev Factory 需要这台电脑上有更新的 Bighelp 插件。请在“设置”中这台电脑的页面上更新。"
+            "state": "translated",
+            "value": "开发工厂需要这台电脑上的 Bighelp 插件更新。请在“设置”里打开这台电脑的页面进行更新。"
           }
         }
       }
@@ -9502,8 +9502,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "扫描文稿需要支持相机的设备。"
+            "state": "translated",
+            "value": "扫描文稿需要一台受支持的相机设备。"
           }
         }
       }
@@ -9916,8 +9916,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "编辑访问设置"
+            "state": "translated",
+            "value": "编辑访问权限"
           }
         }
       }
@@ -9939,8 +9939,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "作为文本编辑"
+            "state": "translated",
+            "value": "以文本形式编辑"
           }
         }
       }
@@ -10031,8 +10031,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "空白"
+            "state": "translated",
+            "value": "空"
           }
         }
       }
@@ -10307,8 +10307,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "每次工具迭代"
+            "state": "translated",
+            "value": "每次工具调用"
           }
         }
       }
@@ -10468,8 +10468,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "参考模型失败时"
+            "state": "translated",
+            "value": "参考模型失败处理策略"
           }
         }
       }
@@ -10491,8 +10491,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "分发方式"
+            "state": "translated",
+            "value": "扇出（分发）"
           }
         }
       }
@@ -11204,8 +11204,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "Gemini 没有接受这个机器人的 API 密钥。请检查你电脑上的密钥，然后重试。"
+            "state": "translated",
+            "value": "Gemini 没有接受这个机器人的 API 密钥。请检查你的电脑上的密钥，然后重试。"
           }
         }
       }
@@ -11273,8 +11273,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "Gemini 结束了通话。Gemini 表示：“%@”你已开始的工作会继续进行。"
+            "state": "translated",
+            "value": "Gemini 结束了通话。Gemini 表示：“%@”。你已开始的工作会继续进行。"
           }
         }
       }
@@ -11986,8 +11986,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "随时待命"
+            "state": "translated",
+            "value": "随时为你服务"
           }
         }
       }
@@ -12032,8 +12032,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "Hermes 会再次检查方案，然后为所有可共用的机器人运行一个消息服务。"
+            "state": "translated",
+            "value": "Hermes 会再次检查方案，然后为所有能共用该服务的机器人只运行一个消息服务。"
           }
         }
       }
@@ -12561,8 +12561,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "这个聊天要怎么工作？"
+            "state": "translated",
+            "value": "这个聊天应如何运作？"
           }
         }
       }
@@ -12584,8 +12584,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "这个机器人的标志在各处的样子"
+            "state": "translated",
+            "value": "这个机器人的标志在各处的显示效果"
           }
         }
       }
@@ -13228,8 +13228,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "它仍保留在其聊天中。"
+            "state": "translated",
+            "value": "它会留在原来的聊天里。"
           }
         }
       }
@@ -13343,8 +13343,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "它的持续聊天"
+            "state": "translated",
+            "value": "它持续进行的聊天"
           }
         }
       }
@@ -13412,8 +13412,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "只显示你的机器人和聊天。"
+            "state": "translated",
+            "value": "只有你的机器人和它们的聊天，没有别的。"
           }
         }
       }
@@ -13642,8 +13642,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "最后说：%@"
+            "state": "translated",
+            "value": "最后发言：%@"
           }
         }
       }
@@ -13757,8 +13757,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "让智能体使用你的邮件、笔记等应用"
+            "state": "translated",
+            "value": "让智能体使用你的邮件、笔记等内容"
           }
         }
       }
@@ -14470,8 +14470,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "设为机器人默认"
+            "state": "translated",
+            "value": "设为机器人的默认设置"
           }
         }
       }
@@ -15850,8 +15850,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "已移除名字。"
+            "state": "translated",
+            "value": "名字已移除。"
           }
         }
       }
@@ -15873,8 +15873,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "已保存名字。"
+            "state": "translated",
+            "value": "名字已保存。"
           }
         }
       }
@@ -15942,8 +15942,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "除非你自己输入，否则会根据你的消息命名。"
+            "state": "translated",
+            "value": "除非你自己输入名字，否则会根据你的消息命名。"
           }
         }
       }
@@ -15965,8 +15965,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "连接遇到困难？"
+            "state": "translated",
+            "value": "需要连接方面的帮助吗？"
           }
         }
       }
@@ -16217,8 +16217,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "新建"
+            "state": "translated",
+            "value": "新建机器人或群聊"
           }
         }
       }
@@ -16768,8 +16768,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "还没有想法"
+            "state": "translated",
+            "value": "还没有灵感"
           }
         }
       }
@@ -17550,8 +17550,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "添加之前不会运行任何内容。"
+            "state": "translated",
+            "value": "在你添加之前，任何内容都不会运行。"
           }
         }
       }
@@ -18194,8 +18194,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "设置步骤"
+            "state": "translated",
+            "value": "引导步骤"
           }
         }
       }
@@ -18217,8 +18217,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "每轮用户消息一次"
+            "state": "translated",
+            "value": "每个用户回合一次"
           }
         }
       }
@@ -18286,8 +18286,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "与每个机器人保持一个持续的聊天。"
+            "state": "translated",
+            "value": "与每个机器人保持一个持续进行的聊天。"
           }
         }
       }
@@ -18608,8 +18608,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "启动模式"
+            "state": "translated",
+            "value": "打开方式"
           }
         }
       }
@@ -18654,8 +18654,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "打开链接方式"
+            "state": "translated",
+            "value": "链接打开方式"
           }
         }
       }
@@ -19274,8 +19274,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "需要先打开一个 Hermes 原生会话，才能添加 PDF 页面。"
+            "state": "translated",
+            "value": "PDF 页面需要一个当前打开的 Hermes 原生会话。"
           }
         }
       }
@@ -19872,8 +19872,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "选一个开始，或让%@给你出主意。"
+            "state": "translated",
+            "value": "选一个起始提示，或让%@给你出主意。"
           }
         }
       }
@@ -19895,8 +19895,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "选一个开始，或直接告诉%@你想要什么。"
+            "state": "translated",
+            "value": "选一个起始提示，或直接告诉%@你想要什么。"
           }
         }
       }
@@ -20309,8 +20309,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "按住 1 秒即可选择%@。"
+            "state": "translated",
+            "value": "按住 1 秒即可解锁%@。"
           }
         }
       }
@@ -20332,8 +20332,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "按住说话"
+            "state": "translated",
+            "value": "点按说话"
           }
         }
       }
@@ -20400,8 +20400,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "预览：%@气泡，浅色模式为%@，深色模式为%@"
+            "state": "translated",
+            "value": "预览：气泡为%@，浅色模式为%@，深色模式为%@"
           }
         }
       }
@@ -20537,8 +20537,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "资料页现在从%@打开"
+            "state": "translated",
+            "value": "资料页现在在%@打开"
           }
         }
       }
@@ -20629,8 +20629,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "无法连接项目更改。请刷新这台电脑后重新打开“项目”。"
+            "state": "translated",
+            "value": "无法连接项目改动。请刷新这台电脑后重新打开“项目”。"
           }
         }
       }
@@ -21089,8 +21089,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "排队发送附件"
+            "state": "translated",
+            "value": "将附件加入队列"
           }
         }
       }
@@ -21112,8 +21112,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "排队发送"
+            "state": "translated",
+            "value": "已排队"
           }
         }
       }
@@ -21823,8 +21823,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "重命名后，它会变成普通聊天，轻点机器人将开始新的机器人聊天。"
+            "state": "translated",
+            "value": "重命名后，它会变成普通聊天；点机器人即可开始新的机器人聊天。"
           }
         }
       }
@@ -23019,8 +23019,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "无法保存，因为固定版本的写入 API 无法在不重置的情况下表示这台电脑的 MoA 隐私过滤。"
+            "state": "translated",
+            "value": "无法保存，因为这台电脑的 MoA 隐私过滤器无法通过锁定的写入 API 表示，除非重置它。"
           }
         }
       }
@@ -24030,8 +24030,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "本次会话"
+            "state": "translated",
+            "value": "会话"
           }
         }
       }
@@ -24191,8 +24191,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "“重新设置”会清除这台电脑在电脑端和此设备上的通知设置，然后重新进行设置。"
+            "state": "translated",
+            "value": "“重新设置”会清除这台电脑的通知设置（电脑上和此设备上的都包括），然后重新设置。"
           }
         }
       }
@@ -24743,8 +24743,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "显示机器人之间说了什么。"
+            "state": "translated",
+            "value": "显示机器人之间的对话。"
           }
         }
       }
@@ -24927,8 +24927,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "使用 %@ 在 %@ 中登录，然后回到这里。"
+            "state": "translated",
+            "value": "在 %@ 中用 %@ 登录，然后回到这里。"
           }
         }
       }
@@ -26353,8 +26353,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "随机一个"
+            "state": "translated",
+            "value": "给我个惊喜"
           }
         }
       }
@@ -26652,8 +26652,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "与机器人说话，即时听到回答。"
+            "state": "translated",
+            "value": "与你的机器人对话，即时听到回答。"
           }
         }
       }
@@ -27157,8 +27157,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "那个聊天现在不可用。你共享的内容仍已保存。"
+            "state": "translated",
+            "value": "那个聊天现在不可用。你分享的内容仍保存着。"
           }
         }
       }
@@ -27318,8 +27318,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "你电脑上的 Hermes 不提供实时语音。请在“设置”中你的电脑页面上更新 Hermes 和 Bighelp 插件，然后重试。"
+            "state": "translated",
+            "value": "你电脑上的 Hermes 不提供实时语音。请到“设置”里你电脑的页面更新 Hermes 和 Bighelp 插件，然后重试。"
           }
         }
       }
@@ -27387,8 +27387,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "机器人的持续聊天"
+            "state": "translated",
+            "value": "机器人持续进行的聊天"
           }
         }
       }
@@ -27410,8 +27410,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "底部栏可放置聊天和最多另外 %lld 项。"
+            "state": "translated",
+            "value": "底部栏可容纳“聊天”，以及最多 %lld 个其他项。"
           }
         }
       }
@@ -27433,8 +27433,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "卡片还会显示步骤内容、等待中的问题和回答的开头几行，从电脑到此设备全程加密。"
+            "state": "translated",
+            "value": "卡片还会显示某个步骤的工作内容、等待中的问题和回答的开头几行，从你的电脑到此设备全程加密。"
           }
         }
       }
@@ -28468,8 +28468,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "这个机器人在你的电脑上没有 Gemini API 密钥。请以 GEMINI_API_KEY 添加一个，然后重试。"
+            "state": "translated",
+            "value": "这个机器人在你的电脑上没有 Gemini API 密钥。请添加一个并命名为 GEMINI_API_KEY，然后重试。"
           }
         }
       }
@@ -28605,8 +28605,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "无法准备这个聊天。请重试。"
+            "state": "translated",
+            "value": "这个聊天未能准备就绪。请重试。"
           }
         }
       }
@@ -28720,8 +28720,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "这个聊天仍在打开"
+            "state": "translated",
+            "value": "这个聊天还在打开中"
           }
         }
       }
@@ -28789,8 +28789,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "这个聊天已在一个带有相同历史记录的新聊天中继续。请在“聊天”中查找。"
+            "state": "translated",
+            "value": "这个聊天已转到一个历史相同的新聊天中继续。请在“聊天”中查找。"
           }
         }
       }
@@ -28927,8 +28927,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "此电脑无需登录。"
+            "state": "translated",
+            "value": "这台电脑无需登录。"
           }
         }
       }
@@ -29226,8 +29226,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "这会在 Hermes 上永久删除该群组，并停止其正在进行的工作。"
+            "state": "translated",
+            "value": "这会在 Hermes 上永久删除该群聊，并停止其正在进行的工作。"
           }
         }
       }
@@ -29387,8 +29387,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "统计我的通勤时间"
+            "state": "translated",
+            "value": "计算我的通勤时间"
           }
         }
       }
@@ -30445,8 +30445,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "更新电脑上的插件后即可添加。"
+            "state": "translated",
+            "value": "更新电脑上的插件后即可添加此项。"
           }
         }
       }
@@ -31119,8 +31119,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "语音报告了一个临时错误。你的通话仍保持连接。"
+            "state": "translated",
+            "value": "语音功能出现临时错误。你的通话仍保持连接。"
           }
         }
       }
@@ -31487,8 +31487,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "可以使用的功能"
+            "state": "translated",
+            "value": "它可以使用的内容"
           }
         }
       }
@@ -32039,8 +32039,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "无法使用工作流"
+            "state": "translated",
+            "value": "工作流不可用"
           }
         }
       }
@@ -32521,8 +32521,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "用几处点缀呈现模糊的周围环境。仅在开启时使用相机。"
+            "state": "translated",
+            "value": "以几种点缀色呈现你模糊的周围环境。仅在开启时使用相机。"
           }
         }
       }
@@ -32613,8 +32613,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "机器人已准备好，可以开始聊天。"
+            "state": "translated",
+            "value": "你的机器人已准备好聊天。"
           }
         }
       }
@@ -32728,8 +32728,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "电脑连上后，你的机器人会显示在这里。"
+            "state": "translated",
+            "value": "电脑响应后，你的机器人会显示在这里。"
           }
         }
       }
@@ -32797,8 +32797,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "手机休眠后，聊天仍会保持开启。"
+            "state": "translated",
+            "value": "手机休眠后，聊天仍会保持打开。"
           }
         }
       }
@@ -33418,8 +33418,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "Bighelp 会保留你的登录信息和偏好设置，清除从这台电脑保存的内容，然后重新下载你的机器人和聊天。"
+            "state": "translated",
+            "value": "Bighelp 会保留你的登录信息和偏好设置，清除它从这台电脑保存下来的内容，然后重新下载你的机器人和聊天。"
           }
         }
       }
@@ -33602,8 +33602,8 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
-            "value": "群组"
+            "state": "translated",
+            "value": "群聊"
           }
         }
       }
